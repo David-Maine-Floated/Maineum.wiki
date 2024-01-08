@@ -20,8 +20,8 @@
 | Liker Id   | Integer   | References User Id    |
 | Article Id | Integer   | References Article Id |
 
-
--| Follows     | Data Type | Details |
- |-------------|-----------|---------|
- | Follower Id | Integer   |         |
- | Followed Id | Integer   |         |
+-
+| Follows     | Data Type | Details |
+|-------------|-----------|---------|
+| Follower Id | Integer   |         |
+| Followed Id | Integer   |         |
