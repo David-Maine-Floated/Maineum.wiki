@@ -32,3 +32,7 @@
 ## Production README 
 - Will give a detailed explanation of the functionality and code behind this website. 
 - Time allotted: .5 days
+
+## Render Hosting
+- Set the site up to be properly hosted
+- Time allotted: .5 days
