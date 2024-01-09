@@ -1,4 +1,5 @@
--
+# Postgres Database Schema
+
 ## `users`
  | column name      | data type | details         |
  |------------------|-----------|-----------------|
@@ -8,6 +9,14 @@
  | `session_token`  | string    | unique, indexed, not null              |
  | `created_at`     | datetime  | not null                               |
  | `updated_at`     | datetime  | not null                               |
+
+- index on `id, unique: true`
+- index on `username, unique: true`
+- index on `session_token, unique: true` 
+- `has_many :articles`
+- `has_many :likes`
+- `has_many :follows`
+- 'belongs_to :follow`
 
 -
 | Articles      | Data Type | Details         |
