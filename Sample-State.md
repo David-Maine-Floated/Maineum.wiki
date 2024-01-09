@@ -14,8 +14,8 @@
    articles: {
       1: {
            id: 1, 
-           title: 'Science proves you can have your cake AND eat it too'
-           body: 'Fellow Heathens! Have I got news for you. A new totally legit experiment...'
+           title: "Science proves you can have your cake AND eat it too'",
+           body: "What actually happens when you ingest cake while still actually having cake left..."
            author_id: 1
       } 
    },
