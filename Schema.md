@@ -1,10 +1,13 @@
 -
-| Users         | Data Type | Details         |
- |---------------|-----------|-----------------|
- | Id            | Integer   | unique, indexed |
- | Username      | String    | unique, indexed |
- | Password      | String    |                 |
- | Session Token | String    |                 |
+## `users`
+ | column name      | data type | details         |
+ |------------------|-----------|-----------------|
+ | `id`             | integer   | unique, indexed, primary key, not null |
+ | `username`       | string    | unique, indexed, not null              |
+ | `passowrd_digest`| string    | not null                               |
+ | `session_token`  | string    | unique, indexed, not null              |
+ | `created_at`     | datetime  | not null                               |
+ | `updated_at`     | datetime  | not null                               |
 
 -
 | Articles      | Data Type | Details         |
@@ -17,11 +20,13 @@
 -
 | Likes      | Data Type | Details               |
 |------------|-----------|-----------------------|
+| Id         | Integer   |                       |
 | Liker Id   | Integer   | References User Id    |
 | Article Id | Integer   | References Article Id |
 
 -
 | Follows     | Data Type | Details |
 |-------------|-----------|---------|
+| Id          | Integer             |
 | Follower Id | Integer   |         |
 | Followed Id | Integer   |         |
