@@ -34,7 +34,7 @@
 - `belongs_to :author`
 - `has_many :likes`
 
-##`likes`
+## `likes`
 | column name     | data type | details               |
 |------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key, indexed                      |
@@ -48,7 +48,7 @@
 - `belongs_to :liker`
 - `belongs_to :article`
 
-##`follows`
+## `follows`
 | column name     | data type | details |
 |-------------|-----------|---------|
 | `id`          | integer   | not null, primary key, indexed          |
