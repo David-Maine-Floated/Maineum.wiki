@@ -17,6 +17,9 @@
 - `/`
    + SplashPage
      - `<Header />`
-     - `<SideBar/>`
+     - `<SideBar />`
+        + `<StaffPics />`
+        + `<RecommendedTopics />`
+        + `<FollowSuggestions />`
      - `<TopicsTab />`
      - `<ArticlesIndex />`
