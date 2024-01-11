@@ -23,3 +23,18 @@
         + `<FollowSuggestions />`
      - `<TopicsTab />`
      - `<ArticlesIndex />`
+- `/createArticle`
+   + `<Header />`
+   + `<NewArticleForm />`
+- `/userProfile/:id`
+   + `<Header />`
+   + `<UserArticlesIndex />`
+   + `<UserProfileDisplay />`
+
+## logged in or logged out
+- `/article/:id`
+   + `<Header />`
+   + `<Article />`
+   + `<AboutAuthor />`
+   + `<MoreArticlesByAuthor />`
+   + `<RecommendedArticles />`
