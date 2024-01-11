@@ -25,6 +25,7 @@
 | `title`       | string    | not null, unique, indexed, unique |
 | `body`        | text      | not null                |
 | `author_id`   | integer   | unique, indexed         |
+| `topics`      | string    | array: true, default: []
 | `created_at`  | datetime  | not null                |
 | `updated_at`  | datetime  | not null                |
 - `author_id` references `users`
